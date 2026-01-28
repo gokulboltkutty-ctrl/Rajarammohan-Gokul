@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Gokul RAJARAMMOHAN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #0f1221;
+      --panel: #151833;
+      --text: #e6e8ff;
+      --muted: #b8baf2;
+      --brand: #7c5cff;
+      --brand-2: #00e3a5;
+      --ring: rgba(124,92,255,.45);
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.05);
+    }
+    * { box-sizing: border-box; }
+    body{
+      margin:0; font-family: Inter, system-ui, sans-serif;
+      color: var(--text); background: var(--bg);
+      line-height:1.6;
+    }
+    a{ color:inherit; text-decoration:none; }
+    .container{ width:min(1100px, 92%); margin:auto; }
+    header{ position:sticky; top:0; background:rgba(15,18,33,.8); backdrop-filter: blur(6px); border-bottom:1px solid rgba(255,255,255,.06); }
+    .nav{ display:flex; justify-content:space-between; align-items:center; padding:12px 0; }
+    .logo{ font-weight:800; font-size:1.3rem; color:var(--brand); }
+    .menu{ display:flex; gap:20px; }
+    .menu a:hover{ color:var(--brand-2); }
+    .hero{ padding:80px 0; text-align:center; }
+    .hero h1{ font-size:3rem; margin-bottom:0.5rem; }
+    .hero p{ color:var(--muted); font-size:1.2rem; }
+    section{ padding:60px 0; }
+    h2{ text-align:center; margin-bottom:40px; font-size:2rem; }
+    .about, .skills, .contact { max-width:800px; margin:auto; text-align:center; }
+    .projects{ display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:20px; }
+    .card{ background: var(--panel); padding:20px; border-radius:var(--radius); box-shadow: var(--shadow); }
+    .card img{ border-radius:var(--radius); width:100%; height:180px; object-fit:cover; }
+    .skills-list{ display:flex; flex-wrap:wrap; justify-content:center; gap:12px; }
+    .skill{ background:rgba(255,255,255,.08); padding:10px 18px; border-radius:30px; font-weight:600; }
+    form{ display:grid; gap:14px; }
+    input, textarea{ padding:12px; border-radius:8px; border:1px solid rgba(255,255,255,.12); background:#0c1024; color:var(--text); }
+    button{ padding:12px; border:none; border-radius:8px; background:var(--brand); color:white; font-weight:600; cursor:pointer; }
+    button:hover{ background:var(--brand-2); color:#0b0f1a; }
+    footer{ text-align:center; padding:20px; color:var(--muted); border-top:1px solid rgba(255,255,255,.06); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">MyPortfolio</div>
+      <nav class="menu">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Hi, I’m Gokul RAJARAMMOHAN</h1>
+      <p>A Product Designer | Developer | Entrepreneur</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container about">
+      <h2>About Me</h2>
+      <p>I’m a motivated junior IT professional making the leap from mechanical engineering, bringing over 3 years of experience in product design and lifecycle management. I’m currently building my skills in JavaScript, Python, HTML, and CSS, and have hands-on front-end development projects under my belt. I thrive on solving problems, thinking analytically, and working with others, and I’m excited to start an entry-level developer role where I can put my skills to work and keep growing.</p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=600&auto=format" alt="Project 1" />
+          <h3>LGB project</h3>
+          <p>Short description about the project. Add link if available.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=600&auto=format" alt="Project 2" />
+          <h3>Petrus project</h3>
+          <p>Short description about the project. Add link if available.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58?q=80&w=600&auto=format" alt="Project 3" />
+          <h3>Petrus onsite project</h3>
+          <p>Short description about the project. Add link if available.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58?q=80&w=600&auto=format" alt="Project 3" />
+          <h3>Excel Project</h3>
+          <p>Short description about the project. Add link if available.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58?q=80&w=600&auto=format" alt="Project 3" />
+          <h3>Portfolio Website</h3>
+          <p>Short description about the project. Add link if available.</p>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58?q=80&w=600&auto=format" alt="Project 3" />
+          <h3>PLM website</h3>
+          <p>Short description about the project. Add link if available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container skills">
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+        <div class="skill">NX CAD</div>
+        <div class="skill">AutoCAD</div>
+        <div class="skill">SolidWorks</div>
+        <div class="skill">Team Center PLM</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container contact">
+      <h2>Contact Me</h2>
+      <form>
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+  
+
+  <footer>
+    <p>© <span id="year"></span> MyPortfolio. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
